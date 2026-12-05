@@ -1,7 +1,7 @@
 # Watchlist — Software Shift Tracker
 
 Rolling list of companies, signals, and narrative threads to diff week-over-week.
-Last updated: 2026-06-13
+Last updated: 2026-12-05
 
 ---
 
@@ -9,12 +9,12 @@ Last updated: 2026-06-13
 
 | Entity | Why we watch | Last known signal | Watch for |
 |---|---|---|---|
-| **Sierra** | Category leader; "software you hire" | **$950M raise May 4 2026; $15B+ valuation; $150M ARR (Feb)** | New logos, churn, IPO signals |
+| **Sierra** | Category leader; "software you hire" | **$1.75B Series F Nov 23 2026; $30B valuation; $400M ARR (Oct 2026); added $150M ARR in Q3 alone** | IPO S-1 watch; whether $400M ARR pace holds |
 | **Decagon** | **$4.5B valuation (Jan 2026 Series D); 100+ enterprise clients; 80%+ deflection rate — watchlist valuation was stale** | Diversification of ARR base | Diversification of ARR base |
 | **11x.ai** | Cautionary tale; ARR/churn issues | **Blog activity May 12-14 2026; 562 employees Apr 30; operational, not winding down** | Renewals, recovery, or wind-down |
-| **Cognition / Devin** | Pricing collapsed $500 → $20/mo | **$1B raised at $25B valuation May 27 2026; $492M ARR disclosed; enterprise logos: Mercedes-Benz, NASA, Goldman Sachs, Santander; 10x enterprise usage growth in 2026** | Whether $492M ARR pace holds; enterprise churn signals |
-| **Harvey** | Cleanest of the cohort; $190M+ ARR Jan 2026 | **BonelliErede firmwide (Jun 11), Datasite integration (Jun 11), SS&C Intralinks (Jun 9); deal-data workflow layer emerging as moat** | Whether M&A workflow integration drives ARR step-up |
-| **Hippocratic AI** | $9/hr vs $90/hr nurse benchmark | **10M patient calls at 99.9% clinical safety (May 27 2026 via DigitalOcean partnership); Grove AI acquired Jan 2026; Life Sciences Division formed** | Outcome data; pharma/medtech vertical formation; ARR update |
+| **Cognition / Devin** | Pricing collapsed $500 → $20/mo | **~$900M ARR (Sep 2026); $1B run-rate crossed per company; Bloomberg: raising at $40–75B valuation** | Whether $900M ARR pace holds; fundraise close; enterprise churn signals |
+| **Harvey** | Cleanest of the cohort; $190M+ ARR Jan 2026 | **$550M raise Sep 2026; $15.5B valuation; $400M+ ARR (Oct 2026); 97% GRR** | Whether deal-data moat (SS&C, Datasite, BonelliErede) drives next ARR step-up |
+| **Hippocratic AI** | $9/hr vs $90/hr nurse benchmark | **Polaris 5.0 (5T-parameter, Apr 2026); 200M+ patient interactions; $3.5B valuation (Series B/C, Jun 2026); pharma/medtech vertical fully formed** | ARR update; whether pharma vertical drives licensing step-up |
 | **Artisan** | "Stop hiring humans" billboards | G2 churn complaints through 2025 | Independent ARR confirmation |
 | **Adept** | Already dissolved (Amazon, Jun 2024) | Reference data point | n/a (canonical death) |
 | **Vapi** | Enterprise voice-agent platform; 1B+ calls | **Grok (xAI) becomes default voice engine across 2.5M+ agents Jun 3 2026; $50M Series B May 12; $500M valuation** | Grok voice quality vs. competitors; enterprise ARR disclosure; xAI ecosystem deepening |
@@ -48,8 +48,8 @@ Last updated: 2026-06-13
 
 | Entity | Move | Watch for |
 |---|---|---|
-| **Salesforce** | **Q1 FY27: Agentforce ARR $1.2B (205% YoY); Agentforce + Data 360 combined ARR $3.4B; 3.8B Agentic Work Units (+111% QoQ); revenue $11.13B (+13%); FY27 guidance raised to $45.9–46.2B** | Q2 FY27 earnings — whether $1.2B Agentforce ARR pace holds; AELA adoption |
-| **ServiceNow** | **Autonomous Workforce expanded at Knowledge 2026 (May 5 2026) — 4 new AI-specialist categories** | Pro Plus uplift sustainability; agent-orchestration positioning |
+| **Salesforce** | **Q3 FY27 (Dec 2): Stopped reporting standalone Agentforce ARR; work units 7.2B (up from 3.8B); Q2 had shown >$1.5B ARR; FY27 guidance raised to $46.25–46.4B; revenue ~$11.6B (+13%)** | Whether ARR metric returns in Q4; whether work-unit growth translates back to ARR |
+| **ServiceNow** | **Q2 FY26: AI ACV crossed $1B; Q3 FY26 (Oct 28): raised AI target to $1.7B but stock fell 19–26% on RPO guidance cut to 18.5% — "AI-rich, seat-growth challenged" narrative forming** | Q4 FY26 earnings; whether RPO deceleration persists or reverses |
 | **Atlassian** | **Q3 FY26: revenue +32% YoY to $1.8B; NRR >120% and ticking up; Rovo AI credits +20% MoM; Data Center seat expansion moderating (cloud migration, not churn)** | Consumption pricing rollout; whether Rovo drives ARR uplift |
 | **Google Antigravity** | **Antigravity 2.0 launched I/O May 19; desktop app, CLI, SDK, managed execution, $100/mo AI Ultra plan; Gemini CLI/Code Assist IDE sunset June 18 2026** | Enterprise Gemini Enterprise Agent Platform adoption; pricing vs. Claude Code/GitHub Copilot |
 | **Gong** | **ARR topped $500M, 55%+ YoY, 10th straight accelerating quarter (May 12 2026)** | Whether AI-native acceleration holds |
@@ -67,7 +67,8 @@ Last updated: 2026-06-13
 | **Jon Yongfook (Bannerbear)** | ~$50K+ MRR, durable | Counter-example: not a wrapper, still growing |
 | **Granola** | $125M Series C, ~$1.5B valuation (Mar 2026) | Whether the meeting-notetaker category consolidates |
 | **Cluely** | $3M ARR mid-2025 | Durability; whether it's a fad |
-| **Bolt.new / Lovable / v0** | **Lovable $400M ARR (Mar 2026); BOLA security crisis May 2026 — 48-day exposure, ~5K apps leaking, poor initial response** | Enterprise adoption; security posture; vibe-coding durability |
+| **Bolt.new / Lovable / v0** | **Lovable $400M Series C at $13.3B (Aug 2026); $600M+ ARR (company run rate); BOLA security crisis recovery confirmed** | Whether $600M ARR is durable; enterprise vs. prosumer mix; Grok Build competitive pressure |
+| **Grok Build** (formerly Cursor) | SpaceX-owned AI IDE; OpenAI model-access saga resolved Dec 2 under new terms | **SpaceX acquisition closed Aug 14; renamed Grok Build; OpenAI new deal Dec 2 2026** | Whether developer adoption holds post-acquisition; OpenAI model dependency risk; Claude Code / Copilot share gains |
 
 ## Narrative threads to watch
 
@@ -79,12 +80,13 @@ Last updated: 2026-06-13
 - **Will Microsoft Copilot move further into bundled M365 tiers?** M365 bundle price increase ~20% confirmed for Jul 1 2026; Copilot Business stays $21/seat; lock-in deadline June 30. Watch whether customers churn on renewal vs. lock in.
 - **Will the AI rollup / "buy-services-inject-AI" thesis produce marquee vehicles?** OpenAI Deployment Company formally launched May 11 2026 ($4B, TPG-led, Tomoro acquisition, ~150 FDEs from day one). Anthropic JV (Blackstone/Goldman, $1.5B) confirmed May 4. Both vehicles are live.
 - **Will GEO (Generative Engine Optimization) develop measurable attribution?** Narrative-level only; no discrete in-window event.
-- **Will Cursor's lead survive Claude Code maturity?** SpaceX IPO happened June 12 (SPCX +19%, $1.77T); Cursor acquisition clock is running (~July 12 target); regulatory scrutiny is the only risk. Claude Code and GitHub Copilot are primary beneficiaries of enterprise buyer uncertainty during transition. Karpathy (Anthropic, May 19) strengthens Claude roadmap.
+- **Cursor/Grok Build — RESOLVED (Aug 14 2026):** SpaceX completed acquisition; Cursor renamed Grok Build. OpenAI ended model access (Nov 12 target), then reached new deal Dec 2 keeping models under stricter terms. Narrative thread closed. Claude Code and GitHub Copilot remain primary enterprise beneficiaries of Grok Build's uncertainty window.
 
 ## Add candidates (to vet next week)
 
-*None — Google Antigravity promoted to main watchlist (SaaS incumbents section) this week.*
+*None — Grok Build promoted to solopreneur/vibe-coding section this week.*
 
 ## Removed (not relevant or covered)
 
 - **Mosaic** — acquired by HiBob (Feb 2025; now "Bob Finance"). No longer an independent embedded-analytics/FP&A signal; kept only as a reference point.
+- **Cursor** — Acquired by SpaceX Aug 14 2026 and rebranded Grok Build. No longer an independent entity; now tracked under Grok Build in the solopreneur/vibe-coding section.
