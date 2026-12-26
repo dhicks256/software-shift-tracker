@@ -1,7 +1,7 @@
 # Watchlist — Software Shift Tracker
 
 Rolling list of companies, signals, and narrative threads to diff week-over-week.
-Last updated: 2026-06-13
+Last updated: 2026-12-26
 
 ---
 
@@ -9,7 +9,7 @@ Last updated: 2026-06-13
 
 | Entity | Why we watch | Last known signal | Watch for |
 |---|---|---|---|
-| **Sierra** | Category leader; "software you hire" | **$950M raise May 4 2026; $15B+ valuation; $150M ARR (Feb)** | New logos, churn, IPO signals |
+| **Sierra** | Category leader; "software you hire" | **$1.75B Series F at $30B reported ~Nov 2026 (unverified); ~$400M run-rate; prior: $950M at $15.8B May 2026** | New logos, churn, IPO signals |
 | **Decagon** | **$4.5B valuation (Jan 2026 Series D); 100+ enterprise clients; 80%+ deflection rate — watchlist valuation was stale** | Diversification of ARR base | Diversification of ARR base |
 | **11x.ai** | Cautionary tale; ARR/churn issues | **Blog activity May 12-14 2026; 562 employees Apr 30; operational, not winding down** | Renewals, recovery, or wind-down |
 | **Cognition / Devin** | Pricing collapsed $500 → $20/mo | **$1B raised at $25B valuation May 27 2026; $492M ARR disclosed; enterprise logos: Mercedes-Benz, NASA, Goldman Sachs, Santander; 10x enterprise usage growth in 2026** | Whether $492M ARR pace holds; enterprise churn signals |
@@ -48,13 +48,13 @@ Last updated: 2026-06-13
 
 | Entity | Move | Watch for |
 |---|---|---|
-| **Salesforce** | **Q1 FY27: Agentforce ARR $1.2B (205% YoY); Agentforce + Data 360 combined ARR $3.4B; 3.8B Agentic Work Units (+111% QoQ); revenue $11.13B (+13%); FY27 guidance raised to $45.9–46.2B** | Q2 FY27 earnings — whether $1.2B Agentforce ARR pace holds; AELA adoption |
-| **ServiceNow** | **Autonomous Workforce expanded at Knowledge 2026 (May 5 2026) — 4 new AI-specialist categories** | Pro Plus uplift sustainability; agent-orchestration positioning |
+| **Salesforce** | **Q3 FY27 (Dec 2): Agentforce ARR dropped from release; 7.2B AWUs in Q3 (metric redefined); FY27 guide $46.25-46.40B; shares reportedly -10% AH. Prior Q1 FY27: Agentforce ARR $1.2B (205% YoY); Agentforce + Data 360 combined ARR $3.4B; 3.8B Agentic Work Units (+111% QoQ); revenue $11.13B (+13%); FY27 guidance raised to $45.9–46.2B** | Q2 FY27 earnings — whether $1.2B Agentforce ARR pace holds; AELA adoption |
+| **ServiceNow** | **2026 AI net-new ACV target raised to $1.7B from $1B (reported, late 2026). Prior: Autonomous Workforce expanded at Knowledge 2026 (May 5 2026) — 4 new AI-specialist categories** | Pro Plus uplift sustainability; agent-orchestration positioning |
 | **Atlassian** | **Q3 FY26: revenue +32% YoY to $1.8B; NRR >120% and ticking up; Rovo AI credits +20% MoM; Data Center seat expansion moderating (cloud migration, not churn)** | Consumption pricing rollout; whether Rovo drives ARR uplift |
 | **Google Antigravity** | **Antigravity 2.0 launched I/O May 19; desktop app, CLI, SDK, managed execution, $100/mo AI Ultra plan; Gemini CLI/Code Assist IDE sunset June 18 2026** | Enterprise Gemini Enterprise Agent Platform adoption; pricing vs. Claude Code/GitHub Copilot |
 | **Gong** | **ARR topped $500M, 55%+ YoY, 10th straight accelerating quarter (May 12 2026)** | Whether AI-native acceleration holds |
 | **HubSpot** | **Q1 2026: Customer Agent 70% resolution rate (up from 65%); Data Agent +122% QoQ; 9,000+ Customer Agent customers; revenue +23% YoY** | Whether Intercom/Zendesk respond to $0.50 pricing undercut |
-| **Snowflake** | **Q1 FY27: product revenue +34% YoY to $1.33B (accelerating from +30%); Snowflake Intelligence accounts doubled QoQ; NRR 126%; $6B AWS 5-year contract** | Whether Intelligence converts into durable AI workload ARR |
+| **Snowflake** | **Q3 FY27: product revenue +45% YoY (reported); CoWork 8,500+ accounts. Prior Q1 FY27: product revenue +34% YoY to $1.33B (accelerating from +30%); Snowflake Intelligence accounts doubled QoQ; NRR 126%; $6B AWS 5-year contract** | Whether Intelligence converts into durable AI workload ARR |
 | **Workday** | **Agent Passport launched June 2 2026 (tests/monitors every AI agent pre/post-production via MCP; Cisco launch partner); Developer Agent + Agent-Ready Tools shipped; GA H2 2026** | Whether governance wedge drives upsell vs. ServiceNow |
 
 ## Solopreneur / micro-SaaS portfolio
@@ -83,7 +83,7 @@ Last updated: 2026-06-13
 
 ## Add candidates (to vet next week)
 
-*None — Google Antigravity promoted to main watchlist (SaaS incumbents section) this week.*
+- **Replit** — ~$1B run-rate; nearest independent Cursor rival (added 2026-12-26).
 
 ## Removed (not relevant or covered)
 
