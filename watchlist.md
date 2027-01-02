@@ -1,7 +1,7 @@
 # Watchlist — Software Shift Tracker
 
 Rolling list of companies, signals, and narrative threads to diff week-over-week.
-Last updated: 2026-06-13
+Last updated: 2027-01-02
 
 ---
 
@@ -9,11 +9,11 @@ Last updated: 2026-06-13
 
 | Entity | Why we watch | Last known signal | Watch for |
 |---|---|---|---|
-| **Sierra** | Category leader; "software you hire" | **$950M raise May 4 2026; $15B+ valuation; $150M ARR (Feb)** | New logos, churn, IPO signals |
+| **Sierra** | Category leader; "software you hire" | **$1.75B Series F at $30B (Nov 23 2026; unverified aggregator); prior $950M May 2026; $150M ARR (Feb)** | New logos, churn, IPO signals |
 | **Decagon** | **$4.5B valuation (Jan 2026 Series D); 100+ enterprise clients; 80%+ deflection rate — watchlist valuation was stale** | Diversification of ARR base | Diversification of ARR base |
 | **11x.ai** | Cautionary tale; ARR/churn issues | **Blog activity May 12-14 2026; 562 employees Apr 30; operational, not winding down** | Renewals, recovery, or wind-down |
-| **Cognition / Devin** | Pricing collapsed $500 → $20/mo | **$1B raised at $25B valuation May 27 2026; $492M ARR disclosed; enterprise logos: Mercedes-Benz, NASA, Goldman Sachs, Santander; 10x enterprise usage growth in 2026** | Whether $492M ARR pace holds; enterprise churn signals |
-| **Harvey** | Cleanest of the cohort; $190M+ ARR Jan 2026 | **BonelliErede firmwide (Jun 11), Datasite integration (Jun 11), SS&C Intralinks (Jun 9); deal-data workflow layer emerging as moat** | Whether M&A workflow integration drives ARR step-up |
+| **Cognition / Devin** | Pricing collapsed $500 → $20/mo | **Reported $3B+ at ~$78B (Dec 2026; $1.4B run-rate, unverified); earlier $1B at $25B May 27 2026; $492M ARR then; enterprise logos: Mercedes-Benz, NASA, Goldman Sachs, Santander; 10x enterprise usage growth in 2026** | Whether $492M ARR pace holds; enterprise churn signals |
+| **Harvey** | Cleanest of the cohort; $190M+ ARR Jan 2026 | **Reported $550M Series H at $15.5B (Sep 2026, unverified). BonelliErede firmwide (Jun 11), Datasite integration (Jun 11), SS&C Intralinks (Jun 9); deal-data workflow layer emerging as moat** | Whether M&A workflow integration drives ARR step-up |
 | **Hippocratic AI** | $9/hr vs $90/hr nurse benchmark | **10M patient calls at 99.9% clinical safety (May 27 2026 via DigitalOcean partnership); Grove AI acquired Jan 2026; Life Sciences Division formed** | Outcome data; pharma/medtech vertical formation; ARR update |
 | **Artisan** | "Stop hiring humans" billboards | G2 churn complaints through 2025 | Independent ARR confirmation |
 | **Adept** | Already dissolved (Amazon, Jun 2024) | Reference data point | n/a (canonical death) |
@@ -48,7 +48,7 @@ Last updated: 2026-06-13
 
 | Entity | Move | Watch for |
 |---|---|---|
-| **Salesforce** | **Q1 FY27: Agentforce ARR $1.2B (205% YoY); Agentforce + Data 360 combined ARR $3.4B; 3.8B Agentic Work Units (+111% QoQ); revenue $11.13B (+13%); FY27 guidance raised to $45.9–46.2B** | Q2 FY27 earnings — whether $1.2B Agentforce ARR pace holds; AELA adoption |
+| **Salesforce** | **Q3 FY27 (Dec 2 2026): Agentforce ARR omitted; 7.2B AWUs; revenue $11.6B +13%; Q2 ARR was $1.5B+. Earlier Q1 FY27: Agentforce ARR $1.2B (205% YoY); Agentforce + Data 360 combined ARR $3.4B; 3.8B Agentic Work Units (+111% QoQ); revenue $11.13B (+13%); FY27 guidance raised to $45.9–46.2B** | Q2 FY27 earnings — whether $1.2B Agentforce ARR pace holds; AELA adoption |
 | **ServiceNow** | **Autonomous Workforce expanded at Knowledge 2026 (May 5 2026) — 4 new AI-specialist categories** | Pro Plus uplift sustainability; agent-orchestration positioning |
 | **Atlassian** | **Q3 FY26: revenue +32% YoY to $1.8B; NRR >120% and ticking up; Rovo AI credits +20% MoM; Data Center seat expansion moderating (cloud migration, not churn)** | Consumption pricing rollout; whether Rovo drives ARR uplift |
 | **Google Antigravity** | **Antigravity 2.0 launched I/O May 19; desktop app, CLI, SDK, managed execution, $100/mo AI Ultra plan; Gemini CLI/Code Assist IDE sunset June 18 2026** | Enterprise Gemini Enterprise Agent Platform adoption; pricing vs. Claude Code/GitHub Copilot |
@@ -83,8 +83,10 @@ Last updated: 2026-06-13
 
 ## Add candidates (to vet next week)
 
-*None — Google Antigravity promoted to main watchlist (SaaS incumbents section) this week.*
+- **Viktor** — $100M Series B Dec 7 2026; agent startup.
+- **Runlayer** — $90M Series B Dec 10 2026; agent infrastructure.
 
 ## Removed (not relevant or covered)
 
+- **Cursor** — acquired by SpaceX (closed Aug 14 2026); now under SpaceXAI.
 - **Mosaic** — acquired by HiBob (Feb 2025; now "Bob Finance"). No longer an independent embedded-analytics/FP&A signal; kept only as a reference point.
